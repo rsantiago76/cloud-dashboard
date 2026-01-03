@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: cloud-dashboard-api
+    env: docker
+    rootDir: backend
+    dockerfilePath: Dockerfile
+    healthCheckPath: /health
+
+  - type: static
+    name: cloud-dashboard-ui
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: VITE_API_BASE_URL
+        value: https://cloud-dashboard-api.onrender.com
