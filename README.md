@@ -18,13 +18,12 @@ A full-stack portfolio project featuring a Dockerized Python REST API and a Reac
 - Top routes table
 - Alerts panel
 
-## 🚀 Local Run (Docker)
-```bash
-docker-compose up --build
-```
-- UI: http://localhost:5173
-- API: http://localhost:8000
-- API Docs: http://localhost:8000/docs
+## 🚀 Live Demo
+
+- Frontend: https://cloud-dashboard-ui.onrender.com/
+- Backend/API: https://cloud-dashboard-v4r3.onrender.com
+- API Docs: https://cloud-dashboard-v4r3.onrender.com/docs
+
 
 ## ☁️ Render Deployment (recommended order)
 1) Deploy **API** as a **Web Service (Docker)** using:
